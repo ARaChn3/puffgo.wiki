@@ -1,10 +1,10 @@
 # Overview
-Package [`puffgo`](https://github.com/H4cK4Just1C3/puffgo) implements a logic-bomb using elementary golang functionalities.
+Package [`puffgo`](https://github.com/ARaChn3/puffgo) implements a logic-bomb using elementary golang functionalities.
 The package breaks the implementation of this into 2 parts. 
 
-The first part is the type [`EventListener`](#type-eventlistener) defined in [`EventListener.go`](https://github.com/NovusEdge/puffgo/blob/main/EventListener.go). It uses a network of channels that help run a subprocess concurrently to detect an arbitrary system event and trigger the logic bomb.
+The first part is the type [`EventListener`](#type-eventlistener) defined in [`EventListener.go`](https://github.com/ARaChn3/puffgo/blob/main/EventListener.go). It uses a network of channels that help run a subprocess concurrently to detect an arbitrary system event and trigger the logic bomb.
 
-The second part is the type [`LogicBomb`](#type-logicbomb) defined in [`LogicBomb.go`](https://github.com/NovusEdge/puffgo/blob/main/LogicBomb.go). The type defines several methods to control the function of the logic bomb.
+The second part is the type [`LogicBomb`](#type-logicbomb) defined in [`LogicBomb.go`](https://github.com/ARaChn3/puffgo/blob/main/LogicBomb.go). The type defines several methods to control the function of the logic bomb.
 
 
 The documentation and definition of each of the types in the package can be found below. See the included examples for more detail. 
