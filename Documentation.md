@@ -91,6 +91,7 @@ func (e *EventListener) Mainloop()
 
 When the function is executed, it starts the "listening" process of the event-listener. Every iteration of the process, it passes the boolean return value obtained by `TriggerFunction`. If the value passed into this channel is `true`, the Bomb goes off and the function: `ExecutionFunction` defined in the type: [`LogicBomb`](#type-logicbomb) is executed.
 
+**NOTE**: _Mainloop starts an infinite loop for the listening process, and not a subprocess._
 
 
 ### func (e *EventListener) Terminate()
