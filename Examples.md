@@ -41,6 +41,7 @@ func executionFunction() {
 }
 ```
 
-You may change `executionFunction` as needed. The same goes for `triggerFunction`. What's the result? Well, it's a logic-bomb that can be programmed to detect and execute virtually anything upon being triggered.
+You may change `executionFunction` as needed. The same goes for `triggerFunction`.
+What's the result? It's a logic bomb that can be programmed to detect and execute _virtually anything_ upon being triggered.
 
 
